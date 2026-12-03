@@ -1,0 +1,14 @@
+# Python y entornos virtuales
+__pycache__/
+*.py[cod]
+venv/
+env/
+.env
+
+# Bases de datos temporales
+chroma_db/
+*.sqlite3
+
+# IDEs
+.vscode/
+.idea/

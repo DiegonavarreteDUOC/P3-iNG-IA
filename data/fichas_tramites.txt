@@ -1,0 +1,54 @@
+=== PGU (Pensión Garantizada Universal) ===
+Descripción: Es un beneficio del Estado que reemplaza a los beneficios del Pilar Solidario, cuyo pago mensual está a cargo del Instituto de Previsión Social (IPS).
+Requisitos:
+- Tener 65 años o más de edad.
+- No integrar el 10% más rico de la población según el Registro Social de Hogares (RSH).
+- Acreditar residencia en el territorio de la República de Chile: período no inferior a 20 años continuos o discontinuos, o un lapso no inferior a cuatro años en los últimos cinco años previos a la solicitud.
+- Contar con una pensión base menor a $1.158.355.
+Monto: El monto máximo es de $214.296 mensuales.
+Fuente: https://www.chileatiende.gob.cl/fichas/65066-pension-garantizada-universal-pgu
+
+=== Bono al Trabajo de la Mujer (BTM) ===
+Descripción: Beneficio en dinero que entrega el Estado para mejorar los ingresos de las mujeres trabajadoras dependientes e independientes.
+Requisitos:
+- Tener entre 25 y 59 años de edad (59 años con 11 meses).
+- Pertenecer al 40% más vulnerable de la población según el Registro Social de Hogares (RSH).
+- Mantener las cotizaciones previsionales y de salud al día.
+- No trabajar en una Institución del Estado ni en una empresa con aporte estatal superior al 50%.
+Monto: Depende de la renta bruta anual y puede pagarse de forma anual o mensual.
+Fuente: https://www.chileatiende.gob.cl/fichas/1285-bono-al-trabajo-de-la-mujer
+
+=== Subsidio de Arriendo ===
+Descripción: Beneficio habitacional que entrega el Estado para que personas o familias allegadas o actualmente arrendatarias puedan pagar una vivienda. Es administrado por el MINVU.
+Requisitos:
+- Ser mayor de 18 años.
+- No ser propietario de una vivienda ni haber sido beneficiado previamente con un subsidio habitacional.
+- Pertenecer hasta el 70% más vulnerable según el Registro Social de Hogares (RSH) y acreditar ahorro mínimo de 4 UF en cuenta de vivienda.
+- Contar con un núcleo familiar (excepto adultos mayores de 60 años o personas con discapacidad).
+Monto: Aporte mensual de hasta 4,2 UF o 4,9 UF según zona geográfica, con tope total de 170 UF.
+Fuente: https://www.chileatiende.gob.cl/fichas/11281-subsidio-de-arriendo
+
+=== Bono de Invierno ===
+Descripción: Beneficio anual pagado automáticamente junto a la pensión del mes de mayo para ayudar a financiar gastos de calefacción durante el invierno.
+Requisitos:
+- Tener 65 años o más al 1 de mayo del año del pago.
+- Ser beneficiario de PGU, Pensión Básica Solidaria de Invalidez o pensiones del IPS/ISL/Capredena/Dipreca inferiores al tope legal.
+Monto: Pago único anual no tributable ni imponible (referencia histórica $77.982).
+Fuente: https://www.chileatiende.gob.cl/fichas/2213-bono-de-invierno
+
+=== Asignación Familiar ===
+Descripción: Beneficio económico mensual para los trabajadores dependientes, independientes, pensionados y beneficiarios del Seguro de Cesantía por cada carga familiar acreditada.
+Requisitos:
+- Ser trabajador dependiente, pensionado o imponente de alguna Caja de Previsión o AFP.
+- Acreditar cargas familiares (hijos hasta 18 años, o hasta 24 años si cursan estudios regulares).
+Monto: Depende del tramo de ingreso mensual del beneficiario (Tramos A, B y C).
+Fuente: https://www.chileatiende.gob.cl/fichas/14901-asignacion-familiar
+
+=== Subsidio Único Familiar (SUF) ===
+Descripción: Beneficio económico mensual destinado a personas de escasos recursos que pertenecen al 60% más vulnerable del RSH y no pueden acceder a la Asignación Familiar.
+Requisitos:
+- Pertenecer al 60% más vulnerable de la población según el Registro Social de Hogares (RSH).
+- No contar con ingresos iguales o superiores al valor del subsidio ni recibir Asignación Familiar.
+- Menores de 18 años deben contar con controles de salud al día (menores de 6) o certificado de alumno regular (mayores de 6).
+Monto: $21.243 mensuales por cada carga familiar acreditada (el doble para personas con discapacidad).
+Fuente: https://www.chileatiende.gob.cl/fichas/33112-subsidio-familiar-suf
